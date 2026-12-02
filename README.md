@@ -44,7 +44,7 @@ The following GPIO signal allocations are covered:
 |---|---|---|
 | GPIO[31:30] | UART | 2 |
 | GPIO[29:22] | SPI | 8 |
-| GPIO[21:0] | General I/O | Described as 8-bit signals in the presentation |
+| GPIO[21:0] | General I/O | 8-bit signals|
 
 ### 5. Power Management (UPF)
 
