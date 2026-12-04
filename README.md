@@ -57,7 +57,7 @@ The following GPIO signal allocations are covered:
 
 There are some list of errors which i have faced during the synthesis of different submodules.
 
-![Unlegalized Placement](images/unlegalized_placement.png)
+![Inverter](Error_snippet/ES1.jpg)
 
 ## Author
 
