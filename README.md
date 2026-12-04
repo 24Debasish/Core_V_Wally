@@ -46,62 +46,12 @@ The following GPIO signal allocations are covered:
 | GPIO[29:22] | SPI | 8 |
 | GPIO[21:0] | General I/O | 8-bit signals|
 
-### 5. Power Management (UPF)
-
-Power intent is defined using an extension of the Tool Command Language (Tcl).
-
-The power-management components include:
-
-- Power Domains
-- Power Supply Network
-- Power State Table
-- Isolation Strategies
-- Retention Strategies
-- Level Shifter Strategies
-- Repeater Strategies
-
 ### 6. Clock Specifications
 
 | Clock | Domain / Connection | Period | Bus |
 |---|---|---|---|
-| CLK | Top Module | — | — |
 | EDGE_CLK | Core | 4 ns | AHB |
 | T_clk | Uncore | 6 ns | APB |
-
-### 7. PVT Corners
-
-PVT represents **Process, Voltage, and Temperature** variations. These corners are used for timing and reliability verification.
-
-- **LVT:** Low Threshold Voltage.
-- **HVT:** High Threshold Voltage.
-- **PVT:** Process, Voltage, and Temperature variations.
-
-### 8. Synthesis Flow
-
-Synthesis is the process of converting high-level hardware descriptions (RTL) into a gate-level netlist while optimizing the design for performance, area, and power constraints.
-
-### 9. Wrapper Module
-
-A wrapper module serves as a boundary between an embedded core and the surrounding chip logic.
-
-Its key functionalities include:
-
-- Supporting observability and controllability of core inputs and outputs during testing.
-- Isolating the core from external logic and preventing unwanted signal interference.
-- Enabling reuse of previously generated test patterns at the top level.
-- Providing a standardized interface for Test Access Mechanisms (TAM) to transfer test data between chip-level and core-level logic.
-
-### 10. Top Module
-
-The top module represents the highest level of the design hierarchy.
-
-Its primary responsibilities include:
-
-- Connecting all submodules and interfaces.
-- Integrating the complete SoC design.
-- Managing the overall design hierarchy.
-
-
 
 ## Author
 
