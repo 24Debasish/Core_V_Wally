@@ -56,9 +56,14 @@ The following GPIO signal allocations are covered:
 ### 7. Design Errors
 
 There are some list of errors which i have faced during the synthesis of different submodules.
-
+####Inverter error
+This problem is ocuur due to absence of the library for the specification.By inserting correct library the error is resolved.
 ![Inverter](Error_snippet/ES1.jpg)
+####Multiple port errors
+This error occur dur to overwrite of port. By properly defining the port the error is resolved.
 ![multiple_ports](Error_snippet/ES2.jpg)
+####Multiple driver errors
+This error is occur due to inappropriate selection of primary net. By selecting proper primary net for supply and ground the error disappear
 ![multiple_drivers](Error_snippet/ES3.jpg)
 
 
