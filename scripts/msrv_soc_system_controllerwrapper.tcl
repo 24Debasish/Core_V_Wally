@@ -328,51 +328,6 @@ group_path -from [all_inputs] -to [all_outputs] -name in2out
 
 #################################################################################
 # Compile the Design
-#
-# Recommended Options:
-#
-#     -scan
-#     -gate_clock (-self_gating)
-#     -retime
-#     -spg
-#
-# Use compile_ultra as your starting point. For test-ready compile, include
-# the -scan option with the first compile and any subsequent compiles.
-#
-# Use -gate_clock to insert clock-gating logic during optimization.  This
-# is now the recommended methodology for clock gating.
-#
-# Use -self_gating option in addition to -gate_clock for potentially saving 
-# additional dynamic power, in topographical mode only. For registers 
-# that are already clock gated, the inserted self-gate will be collapsed 
-# with the existing clock gate. This behavior can be controlled 
-# using the set_self_gating_options command
-# XOR self gating should be performed along with clock gating, using -gate_clock
-# and -self_gating options. XOR self gates will be inserted only if there is 
-# potential power saving without degrading the timing.
-# An accurate switching activity annotation either by reading in a saif 
-# file or through set_switching_activity command is recommended.
-# You can use "set_self_gating_options" command to specify self-gating 
-# options.
-#
-# Use the -spg option to enable Design Compiler Graphical physical guidance flow.
-# The physical guidance flow improves QoR, area and timing correlation, and congestion.
-# It also improves place_opt runtime in IC Compiler.
-#
-# You can selectively enable or disable the congestion optimization on parts of 
-# the design by using the set_congestion_optimization command.
-# This option requires a license for Design Compiler Graphical.
-#
-# The constant propagation is enabled when boundary optimization is disabled. In 
-# order to stop constant propagation you can do the following
-#
-# set_compile_directives -constant_propagation false <object_list>
-#
-# Note: Layer optimization is on by default in Design Compiler Graphical, to 
-#       improve the the accuracy of certain net delay during optimization.
-#       To disable the the automatic layer optimization you can use the 
-#       -no_auto_layer_optimization option.
-#
 #################################################################################
 ## RM+ Variable and Command Settings before first compile_ultra
 #################################################################################
