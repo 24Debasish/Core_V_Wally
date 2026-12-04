@@ -53,6 +53,12 @@ The following GPIO signal allocations are covered:
 | EDGE_CLK | Core | 4 ns | AHB |
 | T_clk | Uncore | 6 ns | APB |
 
+### 7. Design Errors
+
+There are some list of errors which i have faced during the synthesis of different submodules.
+
+![Unlegalized Placement](images/unlegalized_placement.png)
+
 ## Author
 
 **Debasish Ghosh**
