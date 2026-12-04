@@ -67,6 +67,34 @@ This error is occur due to inappropriate selection of primary net. By selecting 
 ![multiple_drivers](Error_snippet/ES3.jpg)
 
 
+## Results
+
+The project focused on understanding and performing synthesis-related activities for the CORE-V WALLY RISC-V design.
+
+The following activities were carried out:
+
+- Studied the CORE-V WALLY architecture and its design hierarchy.
+- Explored the synthesis requirements and design preparation process.
+- Worked with synthesis-related TCL scripts and tool configurations.
+- Examined design constraints and their role in the synthesis process.
+- Gained practical exposure to synthesis tool workflows and debugging.
+- Analyzed synthesis-related issues and explored methods for resolving them.
+
+**Project Status:** Physical synthesis activities are currently in progress. Top-level synthesis has not yet been completed. Therefore, complete synthesis results and final design metrics are not yet available.
+
+## Conclusion
+
+This project provided practical exposure to the synthesis process of the CORE-V WALLY RISC-V design and helped develop an understanding of synthesis workflows, design hierarchy, constraints, and TCL-based automation.
+
+Working on this project strengthened my understanding of synthesis-related concepts and the challenges involved in preparing a complex RISC-V design for implementation.
+
+### Future Work
+
+- Complete top-level synthesis of the CORE-V WALLY design.
+- Analyze the generated synthesis reports.
+- Evaluate area, timing, and other synthesis-related metrics.
+- Investigate and resolve synthesis warnings and design-related issues.
+
 ## Author
 
 **Debasish Ghosh**
