@@ -59,6 +59,8 @@ There are some list of errors which i have faced during the synthesis of differe
 
 ![Inverter](Error_snippet/ES1.jpg)
 ![multiple_ports](Error_snippet/ES2.jpg)
+![multiple_drivers](Error_snippet/ES3.jpg)
+
 
 ## Author
 
